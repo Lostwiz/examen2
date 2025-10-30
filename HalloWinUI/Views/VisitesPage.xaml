@@ -27,8 +27,8 @@
                 Width="300"
                 HorizontalAlignment="Left"
                 DisplayMemberPath="Nom"
-                ItemsSource=""
-                SelectedValue="" />
+                ItemsSource="{x:Bind ViewModel.Enfants}"
+                SelectedValue="{x:Bind ViewModel.EnfantSelectionne, Mode=TwoWay}" />
         </StackPanel>
 
         <Grid Grid.Row="2">

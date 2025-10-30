@@ -25,7 +25,7 @@ namespace HalloWinUI.ViewModels.Pages
         public ObservableCollection<MaisonViewModel> Maisons { get; }
 
         public string NouvelleMaison { get; set; }
-
+        
         public MainMaisonsViewModel(IHalloweenDataProvider dataProvider)
         {
             _dataProvider = dataProvider;
@@ -53,5 +53,6 @@ namespace HalloWinUI.ViewModels.Pages
                 Maisons.Remove(MaisonSelectionnee); 
             }
         }
+
     }
 }

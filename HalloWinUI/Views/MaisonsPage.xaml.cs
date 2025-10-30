@@ -1,4 +1,6 @@
 using HalloWinUI.Data;
+using HalloWinUI.Models;
+using HalloWinUI.ViewModels;
 using HalloWinUI.ViewModels.Pages;
 using Microsoft.UI.Xaml;
 using Microsoft.UI.Xaml.Controls;
@@ -47,8 +49,14 @@ namespace HalloWinUI.Views
             // Si l'utilisateur a cliqué sur le bouton "Supprimer"
             if (result == ContentDialogResult.Primary)
             {
-                
+                ViewModel.SupprimerMaison();
             }
+        }
+        private  void BtnAjouter_Click(object sender, RoutedEventArgs e)
+        {
+
+            ViewModel.Maisons.Add(new MaisonViewModel(new Maison(TXTAjouter.Text)));
+            FlyoutAjouter.Hide();
         }
     }
 }
