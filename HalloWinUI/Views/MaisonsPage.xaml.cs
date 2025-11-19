@@ -54,7 +54,11 @@ namespace HalloWinUI.Views
         }
         private  void BtnAjouter_Click(object sender, RoutedEventArgs e)
         {
-
+            // TODO: Ce n'est pas le rôle du code behind de manipuler les collections mais
+            //      tu dois appeler une méthode du ViewModel qui elle ajouter l'élément.
+            //      (Comme pour supprimer plus haut).
+            // TODO: Pas d'utilisation de TXTAjouter.Text directement ici,
+            //      va se faire via le binding s'il est fait correctement.
             ViewModel.Maisons.Add(new MaisonViewModel(new Maison(TXTAjouter.Text)));
             FlyoutAjouter.Hide();
         }
